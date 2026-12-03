@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dribbble Clone</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #fffafc;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: white;
+        }
+
+        nav h2 {
+            color: #ea4c89;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            margin: 10px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        input {
+            padding: 15px;
+            width: 300px;
+            border-radius: 25px;
+            border: 1px solid pink;
+        }
+
+        button {
+            background-color: #ea4c89;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .details {
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .join {
+            text-align: center;
+            padding: 60px;
+            background-color: #ffe4ef;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            input {
+                width: 70%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Dribbble</h2>
+    <div>
+        <a href="#">Inspiration</a>
+        <a href="#">Find Work</a>
+        <a href="#">Learn Design</a>
+        <a href="#">Go Pro</a>
+        <a href="#">Sign In</a>
+        <a href="#">Sign Up</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Discover the World's Best Designs</h1>
+    <p>Explore creative work from talented designers.</p>
+    <input type="text" placeholder="Search designs...">
+    <button>Search</button>
+</section>
+
+<section class="gallery">
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=1">
+        <div class="details">
+            <span>Creative Design</span>
+            <span>♥ 120</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=2">
+        <div class="details">
+            <span>UI Design</span>
+            <span>♥ 95</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=3">
+        <div class="details">
+            <span>Web Design</span>
+            <span>♥ 150</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/400/300?random=4">
+        <div class="details">
+            <span>Illustration</span>
+            <span>♥ 85</span>
+        </div>
+    </div>
+
+</section>
+
+<section class="join">
+    <h1>Find Your Next Design Inspiration</h1>
+    <p>Join a community of creative designers.</p>
+    <button>Join Dribbble</button>
+</section>
+
+<footer>
+    <p>Created by: Your Name</p>
+    <p>Register Number: Your Register Number</p>
+</footer>
+
+</body>
+</html>
